@@ -1,0 +1,12 @@
+{
+  "name": "render-http-proxy",
+  "version": "1.0.0",
+  "description": "Simple HTTP proxy for Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "proxy-chain": "^2.4.0"
+  }
+}
